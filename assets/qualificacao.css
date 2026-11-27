@@ -1,0 +1,80 @@
+.qualificacao{
+  display:grid;
+  gap:20px;
+  width:100%;
+  margin:0;
+}
+.qualificacao fieldset{
+  display:grid;
+  gap:9px;
+  min-width:0;
+  margin:0;
+  padding:0;
+  border:0;
+}
+.qualificacao legend{
+  width:100%;
+  margin:0 0 4px;
+  font-size:14px;
+  text-align:center;
+}
+.qualificacao label{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px;
+  border:1px solid var(--linha);
+  color:var(--vinho);
+  font-size:13px;
+  text-align:left;
+  cursor:pointer;
+}
+.qualificacao input[type="radio"]{
+  width:16px;
+  height:16px;
+  margin:0;
+  accent-color:var(--vinho);
+}
+.qualificacao .aceite{
+  align-items:flex-start;
+  padding:0;
+  border:0;
+  font-size:12px;
+  line-height:1.5;
+}
+.qualificacao input[type="checkbox"]{
+  width:16px;
+  height:16px;
+  flex:0 0 16px;
+  margin:2px 0 0;
+  accent-color:var(--vinho);
+}
+.termos{
+  color:var(--vinho);
+  font-size:12px;
+  line-height:1.5;
+  text-align:left;
+}
+.termos summary{
+  cursor:pointer;
+  text-align:center;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.termos p{margin:10px 0 0}
+.aviso-privacidade{
+  margin:0;
+  font-size:12px;
+  line-height:1.5;
+}
+.aviso-privacidade{color:var(--vinho)}
+.qualificacao .botao:disabled{
+  cursor:not-allowed;
+  opacity:.55;
+}
+@media (hover:hover){
+  .qualificacao .botao:hover:disabled{
+    background:var(--vinho);
+    transform:none;
+  }
+}
