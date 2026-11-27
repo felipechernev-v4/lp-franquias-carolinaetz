@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carolina Etz · Canela</title>
+<meta name="description" content="Fale com a loja Carolina Etz de Canela pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FBE4D8">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" href="assets/ivymode-light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/ivymode-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/mulish-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/qualificacao.css">
+<link rel="preconnect" href="https://connect.facebook.net">
+<style>
+@font-face{font-family:'Ivy Mode';src:url(assets/ivymode-light.woff2) format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Ivy Mode';src:url(assets/ivymode-italic.woff2) format('woff2');font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:'Mulish';src:url(assets/mulish-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+
+:root{
+  --creme:#FDEFE6;
+  --pessego:#FBE4D8;
+  --tinta:#220D16;
+  --vinho:#41192B;
+  --vinho-escuro:#13000C;
+  --linha:rgba(34,13,22,.12);
+}
+
+*{box-sizing:border-box}
+html{background:var(--creme)}
+body{
+  margin:0;
+  min-height:100vh;
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  padding:32px 20px;
+  background:linear-gradient(180deg,var(--pessego),var(--creme));
+  color:var(--tinta);
+  font-family:'Mulish',sans-serif;
+  font-weight:700;
+  text-align:center;
+  -webkit-font-smoothing:antialiased;
+}
+main{width:100%;max-width:400px;display:flex;flex-direction:column;align-items:center}
+
+.logo{display:block;width:150px;height:auto;margin-bottom:clamp(40px,9vh,64px)}
+
+h1{
+  font-family:'Ivy Mode',serif;
+  font-weight:300;
+  font-size:clamp(32px,9vw,44px);
+  line-height:1.15;
+  margin:0 0 clamp(28px,5vh,40px);
+  text-wrap:balance;
+}
+h1 em{white-space:nowrap}
+
+.botao{
+  display:block;
+  width:100%;
+  padding:20px 16px;
+  background:var(--vinho);
+  color:var(--creme);
+  font-size:14px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  text-decoration:none;
+  border-radius:2px;
+  transition:transform .18s ease,background-color .18s ease;
+}
+.botao:active{background:var(--vinho-escuro)}
+.botao:focus-visible,.lista a:focus-visible{outline:2px solid var(--vinho);outline-offset:3px}
+
+.lista{list-style:none;width:100%;margin:0;padding:0;border-top:1px solid var(--linha)}
+.lista a{
+  display:block;
+  padding:18px 8px;
+  color:var(--vinho);
+  font-size:13px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  text-decoration:none;
+  border-bottom:1px solid var(--linha);
+  transition:background-color .18s ease;
+}
+
+@media (hover:hover){
+  .botao:hover{background:var(--vinho-escuro);transform:translateY(-4px)}
+  .lista a:hover{background:rgba(228,203,173,.45)}
+}
+@media (prefers-reduced-motion:reduce){
+  .botao,.lista a{transition:none}
+  .botao:hover{transform:none}
+}
+</style>
+<link rel="stylesheet" href="assets/responsive.css">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+document.querySelector('script[src*="fbevents.js"]').onerror = function () { window.pixelBloqueado = true; };
+fbq('init', '29528790100079158');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=29528790100079158&ev=PageView&noscript=1"></noscript>
+</head>
+<body>
+<main>
+  <img class="logo" src="assets/logo.webp" alt="Carolina Etz" width="660" height="278">
+  <h1>Fale com a loja de <em>Canela</em>.</h1>
+  <form class="qualificacao" id="qualificacao" data-whatsapp="https://wa.me/5551995463722?text=Ol%C3%A1!%20Vim%20pelo%20an%C3%BAncio%20da%20Carolina%20Etz%20em%20Canela%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." data-loja="Canela">
+    <fieldset>
+      <legend>O atendimento é para você?</legend>
+      <label for="genero-mulher"><input id="genero-mulher" type="radio" name="genero" value="Sim, sou mulher" required> Sim, sou mulher</label>
+      <label for="genero-outra-pessoa"><input id="genero-outra-pessoa" type="radio" name="genero" value="Não / É para outra pessoa"> Não / É para outra pessoa</label>
+    </fieldset>
+    <fieldset>
+      <legend>Qual a sua idade?</legend>
+      <label for="idade-ate-17"><input id="idade-ate-17" type="radio" name="idade" value="Menos de 18 anos" required> Menos de 18 anos</label>
+      <label for="idade-18-35"><input id="idade-18-35" type="radio" name="idade" value="Entre 18 e 35 anos"> Entre 18 e 35 anos</label>
+      <label for="idade-36-55"><input id="idade-36-55" type="radio" name="idade" value="Entre 36 e 55 anos"> Entre 36 e 55 anos</label>
+      <label for="idade-mais-55"><input id="idade-mais-55" type="radio" name="idade" value="Mais de 55 anos"> Mais de 55 anos</label>
+    </fieldset>
+    <label class="aceite" for="consentimento-termos">
+      <input id="consentimento-termos" type="checkbox" name="consentimento" value="Concordo" required>
+      <span>Concordo em enviar minhas respostas e ser redirecionada para o WhatsApp da <strong>Carolina Etz</strong>.</span>
+    </label>
+    <details class="termos">
+      <summary>Termos de Atendimento — Carolina Etz</summary>
+      <p>As informações selecionadas neste formulário são utilizadas exclusivamente para agilizar e personalizar o seu atendimento via WhatsApp com a loja Carolina Etz. Nenhum dado é vendido ou compartilhado com terceiros. Ao prosseguir, você concorda em ser redirecionada para o aplicativo WhatsApp para iniciar a conversa.</p>
+    </details>
+    <p class="aviso-privacidade">Suas respostas serão incluídas na mensagem enviada à loja pelo WhatsApp.</p>
+    <button class="botao" id="whatsapp" type="submit" disabled>Falar no WhatsApp</button>
+  </form>
+</main>
+
+<script src="assets/qualificacao.js" defer></script>
+</body>
+</html>

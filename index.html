@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carolina Etz · Lojas</title>
+  <meta name="description" content="Fale com a loja Carolina Etz da sua cidade pelo WhatsApp.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FBE4D8">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <style>
+    @font-face {
+      font-family: 'Ivy Mode';
+      src: url(assets/ivymode-light.woff2) format('woff2');
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Ivy Mode';
+      src: url(assets/ivymode-italic.woff2) format('woff2');
+      font-weight: 300;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Mulish';
+      src: url(assets/mulish-bold.woff2) format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --creme: #FDEFE6;
+      --pessego: #FBE4D8;
+      --tinta: #220D16;
+      --vinho: #41192B;
+      --vinho-escuro: #13000C;
+      --linha: rgba(34, 13, 22, .12);
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--creme); }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      background: linear-gradient(180deg, var(--pessego), var(--creme));
+      color: var(--tinta);
+      font-family: 'Mulish', sans-serif;
+      font-weight: 700;
+      text-align: center;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 400px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .logo {
+      display: block;
+      width: 150px;
+      height: auto;
+      margin-bottom: clamp(40px, 9vh, 64px);
+    }
+    h1 {
+      font-family: 'Ivy Mode', serif;
+      font-weight: 300;
+      font-size: clamp(32px, 9vw, 44px);
+      line-height: 1.15;
+      margin: 0 0 clamp(28px, 5vh, 40px);
+      text-wrap: balance;
+    }
+    h1 em { white-space: nowrap; }
+    .botao {
+      display: block;
+      width: 100%;
+      padding: 20px 16px;
+      background: var(--vinho);
+      color: var(--creme);
+      font-size: 14px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: transform .18s ease, background-color .18s ease;
+    }
+    .botao:active { background: var(--vinho-escuro); }
+    .botao:focus-visible, .lista a:focus-visible {
+      outline: 2px solid var(--vinho);
+      outline-offset: 3px;
+    }
+    .lista {
+      list-style: none;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--linha);
+    }
+    .lista a {
+      display: block;
+      padding: 18px 8px;
+      color: var(--vinho);
+      font-size: 13px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-bottom: 1px solid var(--linha);
+      transition: background-color .18s ease;
+    }
+    @media (hover: hover) {
+      .botao:hover {
+        background: var(--vinho-escuro);
+        transform: translateY(-4px);
+      }
+      .lista a:hover { background: rgba(228, 203, 173, .45); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .botao, .lista a { transition: none; }
+      .botao:hover { transform: none; }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/responsive.css">
+</head>
+<body>
+  <main>
+    <img class="logo" src="assets/logo.webp" alt="Carolina Etz" width="660" height="278">
+    <h1>Escolha a <em>sua</em> loja.</h1>
+    <ul class="lista">
+      <li><a href="whatsapp-sao-joao-del-rei.html" target="_blank" rel="noopener noreferrer">São João del-Rei</a></li>
+      <li><a href="whatsapp-vicosa.html" target="_blank" rel="noopener noreferrer">Viçosa</a></li>
+      <li><a href="whatsapp-salvador.html" target="_blank" rel="noopener noreferrer">Salvador</a></li>
+      <li><a href="whatsapp-uba.html" target="_blank" rel="noopener noreferrer">Ubá</a></li>
+      <li><a href="whatsapp-sete-lagoas.html" target="_blank" rel="noopener noreferrer">Sete Lagoas</a></li>
+      <li><a href="whatsapp-pedro-leopoldo.html" target="_blank" rel="noopener noreferrer">Pedro Leopoldo</a></li>
+      <li><a href="whatsapp-canela.html" target="_blank" rel="noopener noreferrer">Canela</a></li>
+      <li><a href="whatsapp-belo-horizonte-pretty-mommy.html" target="_blank" rel="noopener noreferrer">Belo Horizonte · Pretty Mommy Lingerie</a></li>
+      <li><a href="whatsapp-pirapora.html" target="_blank" rel="noopener noreferrer">Pirapora · Bem Me Quer Moda Íntima</a></li>
+      <li><a href="whatsapp-maraba.html" target="_blank" rel="noopener noreferrer">Marabá · Senssi Lingerie</a></li>
+      <li><a href="whatsapp-sao-jose-do-rio-preto.html" target="_blank" rel="noopener noreferrer">São José do Rio Preto · Sentirmi</a></li>
+      <li><a href="whatsapp-cuiaba.html" target="_blank" rel="noopener noreferrer">Cuiabá · DMS Lingerie Gestante</a></li>
+      <li><a href="whatsapp-resende-costa.html" target="_blank" rel="noopener noreferrer">Resende Costa · Flor de Cerejeira</a></li>
+    </ul>
+  </main>
+</body>
+</html>
